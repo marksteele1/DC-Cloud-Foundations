@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Coffee Nook</title>
+  <meta name="description" content="The Coffee Nook — a cozy cafe for slow mornings & good conversations.">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo">
+        <img src="assets/images/logo.svg" alt="The Coffee Nook logo" width="28" height="28">
+        <span>The Coffee Nook</span>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#hours">Hours & Location</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Welcome">
+    <div class="inner">
+      <p class="small" style="padding-top:150px;">Nestle into a soft seat, breathe in fresh espresso, and let time slow down.</p>
+      <a class="btn" href="#menu">See Menu Highlights</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About The Coffee Nook</h2>
+        <p>
+          A neighborhood corner for quiet mornings and unhurried afternoons. We pull classic espresso,
+          steep fragrant teas, and bake small-batch pastries with simple, honest ingredients.
+        </p>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <h2>Menu Highlights</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <img src="assets/images/latte.jpg" alt="Craft latte">
+            <div class="pad">
+              <h3>House Latte</h3>
+              <p class="small">Velvety microfoam over a double shot. Oat, almond, or dairy.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/pastry.jpg" alt="Fresh pastry">
+            <div class="pad">
+              <h3>Morning Pastry</h3>
+              <p class="small">Croissants, muffins, and seasonal bakes made fresh each morning.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/images/interior.jpg" alt="Cozy seating">
+            <div class="pad">
+              <h3>Cozy Corner</h3>
+              <p class="small">Plenty of nooks for reading, studying, or a quick chat.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container">
+        <h2>Gallery</h2>
+        <div class="gallery">
+          <img src="assets/images/latte.jpg" alt="Latte art close-up">
+          <img src="assets/images/pastry.jpg" alt="Pastries on display">
+          <img src="assets/images/interior.jpg" alt="Cafe interior">
+          <img src="assets/images/hero.jpg" alt="Warm ambiance">
+        </div>
+      </div>
+    </section>
+
+    <section id="hours" class="section">
+      <div class="container">
+        <h2>Hours & Location</h2>
+        <div class="hours">
+          <div>
+            <p><strong>Address:</strong> 123 Bean Lane, Yourtown</p>
+            <p><strong>Hours:</strong></p>
+            <ul>
+              <li>Mon–Fri: 7:00 AM – 6:00 PM</li>
+              <li>Sat: 8:00 AM – 6:00 PM</li>
+              <li>Sun: 8:00 AM – 4:00 PM</li>
+            </ul>
+            <p class="small">Street parking available. Wheelchair accessible entrance.</p>
+          </div>
+          <div class="map">
+            <img src="assets/images/map.png" alt="Map to The Coffee Nook" style="width:100%;display:block">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div>&copy; <span id="year"></span> The Coffee Nook</div>
+        <div>Website created by IT Person</div>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
